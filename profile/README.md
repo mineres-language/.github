@@ -1,12 +1,21 @@
-## Hi there 👋
+# Minerês Language
 
-<!--
+**Minerês** é uma linguagem de programação inspirada no dialeto mineiro, onde o código é escrito com o sotaque e o carisma de Minas Gerais. Os programas são chamados de "causos" e os arquivos usam a extensão `.uai`.
 
-**Here are some ideas to get you started:**
+Acesse o site oficial para ver a especificação completa da linguagem e o dicionário de termos:
+**[mineres-language.github.io](https://mineres-language.github.io/)**
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+---
+
+## Repositórios
+
+### [mineres-interpreter](https://github.com/mineres-language/mineres-interpreter)
+Interpretador da linguagem Minerês, construído em Python com pipeline modular: analisador léxico, analisador sintático, gerador de código intermediário e máquina virtual.
+
+### [mineres-extension](https://github.com/mineres-language/mineres-extension)
+Extensão oficial para o Visual Studio Code com realce de sintaxe e execução de programas `.uai` diretamente no editor. 
+
+O interpretador Minerês está embutido na extensão, sem necessidade de instalação adicional. Disponível no [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=grupo-mineres.mineres).
+
+### [mineres-language.github.io](https://github.com/mineres-language/mineres-language.github.io)
+Código-fonte do site oficial da linguagem, com a especificação completa e o dicionário de termos Minerês.
